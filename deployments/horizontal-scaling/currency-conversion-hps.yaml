@@ -10,4 +10,4 @@ spec:
     apiVersion: apps/v1
     kind: Deployment
     name: currency-conversion
-  targetCPUUtilizationPercentage: 10
+  targetCPUUtilizationPercentage: 70
